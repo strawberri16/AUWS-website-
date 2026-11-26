@@ -1,1 +1,1 @@
-# AUWS-website-
+#official website for the Auckland Univeristy Women of Science organisation. Current facilities include newsletter, job postings and sponsors wall. 
